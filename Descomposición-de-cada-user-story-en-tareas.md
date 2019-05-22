@@ -1,6 +1,7 @@
 # Yo como usuario quiero que el servidor implemente una librería que utilice un controlador RAID 5 para el almacenamiento de mis imágenes.
 
    -Implementar la estructura basica de un RAID 5.
+
    -Implementar los discos virtuales y la forma en la que se van a almacenar los datos en los mismos.
    -Hacer pruebas de almacenamiento de datos en el RAID 5 y pruebas de edición y eliminación de metadata.
    -Integrar el RAID 5 al servidor.
