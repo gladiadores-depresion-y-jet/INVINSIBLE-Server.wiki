@@ -18,8 +18,8 @@
 
 -Yo como usuario quiero que la información se pueda almacenar en algún formato, ya sea JSON o XML.
 
-- Yo como usuario quiero que la información de nombre de imagen , autor , año de creación , tamaño de la imagen y descripción se guarde de manera permanente a menos de que yo la elimine.
+-Yo como usuario quiero que la información de nombre de imagen , autor , año de creación , tamaño de la imagen y descripción se guarde de manera permanente a menos de que yo la elimine.
 
-- Yo como usuario quiero que existan comandos de commit y rollback para mantener un control de versiones.
+-Yo como usuario quiero que existan comandos de commit y rollback para mantener un control de versiones.
 
 -Yo como usuario quiero que exista un servidor que permita la conexión de múltiples clientes para    compartir la biblioteca con más de un usuario.
