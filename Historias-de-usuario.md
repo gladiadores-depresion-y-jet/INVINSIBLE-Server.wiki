@@ -1,5 +1,5 @@
 
--Yo como usuario quiero que el servidor implemente una librería que utilice un controlador RAID 5 para el almacenamiento de mis imágenes.
+- Yo como usuario quiero que el servidor implemente una librería que utilice un controlador RAID 5 para el almacenamiento de mis imágenes.
 
 -Yo como usuario quiero que el controlador sea capaz de reponerse de fallos para mantener los datos íntegros.
  
