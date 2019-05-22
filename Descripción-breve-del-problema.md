@@ -1,4 +1,4 @@
-Welcome to the INVINSIBLE-Server wiki!MyInvencibleLibrary consiste en un sistema cliente/servidor que permite el almacenamiento de galerías de
+MyInvencibleLibrary consiste en un sistema cliente/servidor que permite el almacenamiento de galerías de
 imágenes con posibilidad de reponerse a fallos. El sistema cuenta con los siguientes elementos:
 
 - ServerLibrary: Permite a múltiples clientes acceder a la información de MyInvincibleLibrary.
